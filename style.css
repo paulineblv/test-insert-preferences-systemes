@@ -1,0 +1,92 @@
+body, html {
+    margin: 0;
+    padding: 0;
+
+    background-color: rgba(239, 231, 212, 1);
+}
+
+img {
+    width: 100%;
+    height: 100%;
+}   
+ 
+
+.orangeRectangle {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    z-index: 10000;
+
+    transform: translate(-50%, -50%);
+    
+    width: 84%;
+    padding: 25px;
+    aspect-ratio: 16 / 9;
+
+    background-color: #ff5e32;
+
+    /* display: none; */
+}
+
+.screenHeight {
+    width: 100%;
+    height: 100vh;
+
+    /* filter: url(#noise-texture); */
+
+    overflow: hidden;
+    
+}
+
+.firstLine {
+    width: 150%;
+    margin-left: -25%;
+    height: 50%;
+
+    display: flex;
+
+    animation: shiftLeft 20s ease-in-out infinite 
+    alternate
+    ;
+}
+
+.secondLine {
+    width: 150%;
+    margin-left: -25%;
+    height: 50%;
+
+    display: flex;
+    transform: scaleX(-1);
+
+    animation: shiftRight 20s ease-in-out infinite 
+    alternate
+    ;
+}
+
+.child {
+    width: 20%;
+    height: 100%;
+    background: #16108A;
+    background: linear-gradient(90deg,rgba(22, 16, 138, 1) 0%, rgba(239, 231, 212, 1) 100%);
+    filter: url(#noise-texture);
+
+}
+
+@keyframes shiftLeft {
+    0% { transform: translateX(0); }
+    100% { transform: translateX(-15%); }
+}
+
+@keyframes shiftRight {
+    0% { transform: scaleX(-1) translateX(0); }
+    100% { transform: scaleX(-1) translateX(-15%); }
+}
+
+
+
+/* SMARTPHONE MODE PORTRAIT */
+@media screen and (orientation: portrait) {
+
+   
+
+}
